@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro administrador</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-role="administrador">
+  <div class="container">
+    <div class="card">
+      <div class="card-header">Registrarse</div>
+      <div class="card-body">
+        <form id="registerForm">
+          <label>Nombre</label>
+          <input type="text" name="name" required />
+          <label>Email</label>
+          <input type="email" name="email" required />
+          <label>Contraseña</label>
+          <input type="password" name="password" required />
+          <div class="actions">
+            <button type="submit">Crear cuenta</button>
+            <a href="./index.html">Volver</a>
+          </div>
+        </form>
+        <p class="message muted">Serás redirigido al login</p>
+      </div>
+    </div>
+  </div>
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/inject-actions.js"></script>
+</html>
+</html>
